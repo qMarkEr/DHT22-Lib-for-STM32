@@ -1,0 +1,5 @@
+../Core/Src/DHT22.c:3:6:delay_us	2
+../Core/Src/DHT22.c:9:10:expect_pulse	3
+../Core/Src/DHT22.c:18:5:read_data	10
+../Core/Src/DHT22.c:66:7:GetTemperature	2
+../Core/Src/DHT22.c:73:7:GetHumidity	1

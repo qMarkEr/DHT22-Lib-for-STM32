@@ -1,0 +1,5 @@
+../Core/Src/DHT22.c:3:6:delay_us	8	static
+../Core/Src/DHT22.c:9:10:expect_pulse	32	static
+../Core/Src/DHT22.c:18:5:read_data	448	static,ignoring_inline_asm
+../Core/Src/DHT22.c:66:7:GetTemperature	24	static
+../Core/Src/DHT22.c:73:7:GetHumidity	24	static
